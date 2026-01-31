@@ -1,0 +1,141 @@
+
+.thumbnail-img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+    box-shadow: 0 0 10px -6px black;
+    transition: transform 0.3s ease-in-out;
+}
+
+.back_btn{
+    position: relative;
+    bottom: 4px;
+}
+.back_icon{
+    width: 2rem;
+    height: 2rem; 
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    background: linear-gradient(to right, #ffffff, #f8f9fa);
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.modern-table th, .modern-table td {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.modern-table th {
+    background: rgba(0, 0, 0, 0.05);
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.modern-table tr:nth-child(even) {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.modern-table tr:hover {
+    background: rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease-in-out;
+}
+
+.modern-table a {
+    color: rgb(129, 20, 246);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.modern-table a:hover {
+    text-decoration: underline;
+}
+.main_bdtl_div{
+    background: rgba(0, 0, 0, 0.05);
+    padding: 25px 20px 25px 20px;
+    border-radius: 5px;
+}
+.bdtl_title{
+    color: rgb(129, 20, 246);
+    font-size: 1.2rem;
+}
+.custom-btn{
+    background-color: white;
+    color: rgb(129, 20, 246);
+    border: 2px solid rgb(129, 20, 246);
+    padding: 5px 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 5px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+
+.list-unstyled li {
+    margin-bottom: 1rem;
+}
+
+.pdf-name-cell {
+    width: 40%;
+    vertical-align: middle;
+}
+
+.action-buttons-cell {
+    width: 60%;
+}
+
+.custom-btn:hover {
+    background-color: rgb(129, 20, 246);
+    color: white;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+@media (max-width: 768px) {
+    .modern-table th, .modern-table td {
+        font-size: 14px;
+        padding: 10px;
+    }
+    .custom-btn {
+        font-size: 10px;
+        padding: 4px 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .bdtl_title {
+        font-size: 1rem;
+    }
+    .back_btn {
+        bottom: 10px;
+    }
+    .back_icon {
+        width: 2rem;
+        height: 2rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .pdf-name-cell, .action-buttons-cell {
+        width: 100%;
+        display: block;
+    }
+    
+    .action-buttons-cell {
+        padding-top: 0;
+    }
+}

@@ -1,0 +1,8 @@
+.main-content {
+  background-color: var(--clr-secondary);
+  flex: 1;
+  padding: 0px;
+}
+.content {
+  min-height: 83vh;
+}
